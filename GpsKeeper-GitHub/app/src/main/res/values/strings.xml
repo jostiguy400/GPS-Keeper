@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GPS Keeper</string>
+    <string name="a11y_description">Selects the Bluetooth audio endpoint chosen by the user in the active phone-call audio menu when requested by GPS Keeper. It inspects only the labels needed to find the call audio selector and the selected Bluetooth device; it does not store or transmit message or contact content.</string>
+</resources>
